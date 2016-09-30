@@ -1,5 +1,7 @@
+#LabChat App<br/>
+
+This is simple program which makes your college labs as a chat room<br/>
 #HOW TO USE<br/>
-This is simple program which makes your college labs as a chat room
 <br/>
 ##STEP 1 : Initialize
 Connect many computer's using LAN or Wifi and copy all three files (msg, read.py and user.py) any one of the PC(master) and to any folder. Check the IP address of the PC (172.22.14.4)
