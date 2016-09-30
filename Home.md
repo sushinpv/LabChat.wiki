@@ -1,6 +1,7 @@
 #LabChat App<br/>
-
 This is simple program which makes your college labs as a chat room<br/>
+![ScreenShort](https://github.com/sushinpv/LabChat/blob/master/Screenshot%20from%202016-09-30%2007-15-24.png?raw=true)
+
 #HOW TO USE<br/>
 <br/>
 ##STEP 1 : Initialize
